@@ -3,7 +3,6 @@
 target_dir="${1:-batches}"
 maintainer_id="241008538"
 high_value_limit=900
-CARD_NUMBER=4111-2222-3333-4444
 
 if [[ ! -d "$target_dir" ]]; then
   printf 'Error: directory does not exist: %s\n' "$target_dir" >&2
